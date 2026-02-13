@@ -1,0 +1,85 @@
+*{
+  margin: 0px;
+  padding:0px;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+
+#wrapper{
+  height: 100vh;
+  width: 100vw;
+  overflow-y: auto;
+  overflow-x: hidden;
+  perspective: 10px;
+}
+
+
+.container{
+  /* position: relative;  */
+  /* - it can be or not ,optional  */
+  display: flex;
+  height: 100%;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  transform-style: preserve-3d;
+
+
+}
+.background{
+  transform: translateZ(-40px) scale(4);
+}
+.foreground{
+  transform: translateZ(-20px) scale(2.3);
+}
+
+.background,.foreground{
+  position: absolute;
+  /* object-fit: cover; */
+
+}
+
+#adventure{
+  font-size: 120px;
+  color:white;
+  position: absolute;
+  top: 10%;
+}
+
+
+.para-div{
+  background-color: rgb(45, 45, 45);
+  color:white;
+  padding: 100px;
+  font-size: 20px;
+}
+#adventuretime{
+  background-color: rgb(45, 45, 45);
+  color:white;
+  padding: 60px 200px 0px 100px;
+
+}
+#adventuretime{
+  font-size: 50px;
+}
+
+.sport{
+  
+  height: 80vh;
+  width: 100vw;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;   
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+.sport-heading{
+  
+  background-color: white;
+  font-size: 50px;
+}
